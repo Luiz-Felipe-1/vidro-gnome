@@ -1,0 +1,21 @@
+/* uma camada só leva o fundo translúcido; o que está dentro dela não pinta nada */
+window, window.background, .background, windowhandle {
+  background-color: color-mix(in srgb, @FUNDO@ @N@%, transparent);
+}
+window.solid-csd, window.solid-csd .background { background-color: @FUNDO@; }
+window.desktopwindow, window.desktopwindow.background { background-color: rgba(0, 0, 0, 0.005); }
+.sidebar-pane, .navigation-sidebar, stacksidebar, placessidebar {
+  background-color: color-mix(in srgb, var(--window-fg-color) 4%, transparent);
+}
+overlay > windowhandle, toolbarview windowhandle, headerbar, headerbar windowhandle,
+headerbar:backdrop, headerbar:backdrop windowhandle, window > windowhandle, window:backdrop > windowhandle,
+.sidebar-pane .navigation-sidebar, .sidebar-pane toolbarview, .sidebar-pane listview, .sidebar-pane list,
+.content-pane, .content-pane toolbarview,
+toolbarview > revealer.top-bar, toolbarview > revealer.bottom-bar,
+toolbarview > .toolbar, .toolbar, searchbar > revealer > box, actionbar > revealer > box,
+toolbarview > .toolbar:backdrop, .toolbar:backdrop, searchbar:backdrop > revealer > box, actionbar:backdrop > revealer > box,
+tabbar, tabbar > revealer > box, tabbar:backdrop > revealer > box,
+.view, textview.view > text, columnview > listview, gridview {
+  background-color: transparent;
+  background-image: none;
+}

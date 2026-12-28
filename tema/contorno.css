@@ -1,0 +1,44 @@
+/* contorno na cor do sistema; discreto quando a janela não está em uso */
+window.csd:not(.maximized):not(.fullscreen):not(.desktopwindow) {
+  outline: 1px solid color-mix(in srgb, var(--accent-bg-color) 80%, transparent);
+  outline-offset: -1px;
+}
+window.csd:not(.maximized):not(.fullscreen):not(.desktopwindow):backdrop {
+  outline-color: color-mix(in srgb, var(--window-fg-color) 14%, transparent);
+}
+/* minimizar, maximizar e fechar */
+windowcontrols > button.minimize, windowcontrols > button.maximize, windowcontrols > button.close,
+windowcontrols > button.minimize:hover, windowcontrols > button.maximize:hover, windowcontrols > button.close:hover,
+windowcontrols > button.minimize:active, windowcontrols > button.maximize:active, windowcontrols > button.close:active {
+  background-color: transparent;
+  box-shadow: none;
+}
+windowcontrols.start > button.minimize > image, windowcontrols.start > button.maximize > image, windowcontrols.start > button.close > image,
+windowcontrols.end > button.minimize > image, windowcontrols.end > button.maximize > image, windowcontrols.end > button.close > image {
+  min-width: 24px;
+  min-height: 24px;
+  border-radius: 8px;
+  color: var(--window-fg-color);
+  background-color: color-mix(in srgb, var(--accent-bg-color) 24%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-bg-color) 60%, transparent);
+}
+windowcontrols.start > button:hover > image, windowcontrols.end > button.minimize:hover > image,
+windowcontrols.end > button.maximize:hover > image {
+  color: white;
+  background-color: color-mix(in srgb, var(--accent-bg-color) 75%, transparent);
+}
+windowcontrols.start > button.close:hover > image, windowcontrols.end > button.close:hover > image {
+  color: white;
+  background-color: #e5484d;
+  box-shadow: inset 0 0 0 1px #ff7a7e;
+}
+windowcontrols.start > button:active > image, windowcontrols.end > button.minimize:active > image,
+windowcontrols.end > button.maximize:active > image, windowcontrols.end > button.close:active > image {
+  opacity: 0.75;
+}
+windowcontrols.start > button:backdrop > image, windowcontrols.end > button.minimize:backdrop > image,
+windowcontrols.end > button.maximize:backdrop > image, windowcontrols.end > button.close:backdrop > image {
+  color: color-mix(in srgb, var(--window-fg-color) 50%, transparent);
+  background-color: color-mix(in srgb, var(--window-fg-color) 5%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--window-fg-color) 12%, transparent);
+}

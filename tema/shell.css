@@ -1,0 +1,25 @@
+/* Vidro: barra e dock transparentes, menus em vidro cinza */
+/* ===== Glassline cinza ===== */
+#panel { background-color: transparent; border: none; height: 30px; box-shadow: none; }
+#panel .panel-button, #panel .panel-button StLabel, #panel .panel-button StIcon,
+#panel .panel-button .system-status-icon, #panel .clock { color: #ffffff; font-weight: 500; }
+#panel .panel-button:hover, #panel .panel-button:active, #panel .panel-button:checked { background-color: rgba(255,255,255,0.16); box-shadow: none; }
+#panel .panel-button:active .clock, #panel .panel-button:checked .clock { background-color: transparent; }
+#panel .workspace-dot { background-color: #ffffff; }
+
+.quick-settings, .datemenu-popover, .popup-menu-content, .calendar-popover {
+  background-color: rgba(92,97,103,0.80); border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 18px; color: #ffffff; box-shadow: 0 8px 24px rgba(0,0,0,0.30); }
+.quick-toggle, .quick-toggle-has-menu, .quick-settings .icon-button, .quick-settings .button,
+.calendar .calendar-day:hover, .events-button, .world-clocks-button, .weather-button, .message {
+  background-color: rgba(255,255,255,0.14); color: #ffffff; }
+.quick-toggle:checked, .quick-toggle-has-menu .quick-toggle:checked, .quick-toggle-menu-button:checked {
+  background-color: rgba(255,255,255,0.92); color: #1d1f21; }
+.quick-slider .slider { -barlevel-height: 14px; -barlevel-background-color: rgba(255,255,255,0.22);
+  -barlevel-active-background-color: #f4f5f6; color: #ffffff; -slider-handle-radius: 7px; }
+.calendar .calendar-day, .calendar .calendar-day-heading, .calendar .calendar-month-header .calendar-month-label,
+.calendar .calendar-month-header .pager-button { background-color: transparent; }
+.calendar .calendar-day.calendar-today, .calendar .calendar-day.calendar-today:hover,
+.calendar .calendar-day.calendar-today:selected { background-color: #f4f5f6 !important; color: #1d1f21 !important; }
+
+#dashtodockContainer .dash-background { border: 1px solid rgba(255,255,255,0.22); border-radius: 16px; }

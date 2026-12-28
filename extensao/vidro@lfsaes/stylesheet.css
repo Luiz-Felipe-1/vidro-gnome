@@ -1,0 +1,128 @@
+/* Vidro: cinza fosco, igual ao tema */
+.vd-painel { width: 400px; padding: 18px 20px; }
+.vd-corpo { spacing: 10px; color: #ffffff; }
+.vd-cabeca { spacing: 8px; }
+.vd-cabeca-titulo { font-size: 1.25em; font-weight: 800; }
+.vd-icone { icon-size: 20px; }
+.vd-icone-peq { icon-size: 16px; }
+.vd-icone-grande { icon-size: 44px; }
+.vd-engrenagem { padding: 5px; border-radius: 99px; color: rgba(255,255,255,0.75); }
+.vd-engrenagem:hover, .vd-engrenagem:focus { background-color: rgba(255,255,255,0.16); color: #ffffff; }
+.vd-linha { spacing: 14px; padding: 6px 4px; border-radius: 10px; }
+.vd-linha-caixa { spacing: 14px; }
+.vd-clicavel:hover, .vd-clicavel:focus { background-color: rgba(255,255,255,0.12); }
+.vd-titulo { font-size: 1em; font-weight: 500; color: #ffffff; }
+.vd-forte { font-weight: 700; }
+.vd-sub { font-size: 0.86em; color: rgba(255,255,255,0.72); font-weight: 400; }
+.vd-destaque { font-size: 1.2em; font-weight: 700; }
+.vd-secao { font-size: 0.88em; color: rgba(255,255,255,0.72); padding-top: 8px; }
+.vd-numero { font-size: 2em; font-weight: 400; }
+.vd-pct { font-size: 0.9em; min-width: 44px; text-align: right; }
+.vd-nome-app { width: 110px; }
+.vd-tracos { height: 9px; color: #ffffff; }
+.vd-tracos-peq { height: 7px; }
+.vd-divisor { background-color: rgba(255,255,255,0.18); }
+.vd-link { font-size: 0.9em; color: rgba(255,255,255,0.85); text-decoration: underline; padding: 3px 0; }
+.vd-link:hover, .vd-link:focus { color: #ffffff; }
+.vd-vazio { color: rgba(255,255,255,0.72); padding: 28px 0; }
+.vd-chave { width: 40px; height: 22px; border-radius: 99px; background-color: rgba(255,255,255,0.22); padding: 0 3px; }
+.vd-chave:focus { box-shadow: 0 0 0 2px rgba(255,255,255,0.5); }
+.vd-chave.ligada { background-color: rgba(255,255,255,0.92); }
+.vd-chave-bola { width: 16px; height: 16px; border-radius: 99px; background-color: #ffffff; }
+.vd-chave.ligada .vd-chave-bola { background-color: #4b5157; }
+
+.vd-pilhas { spacing: 72px; padding: 4px 0; }
+.vd-pilha-coluna { spacing: 4px; }
+.vd-pilha { width: 58px; height: 108px; }
+.vd-pilha-icone { icon-size: 24px; color: #15171a; padding-top: 8px; }
+.vd-estado { color: rgba(255,255,255,0.8); }
+.vd-modos { spacing: 4px; padding: 4px; border-radius: 12px; background-color: rgba(0,0,0,0.14); }
+.vd-modo { padding: 7px 4px; border-radius: 9px; font-size: 0.92em; }
+.vd-modo:hover, .vd-modo:focus { background-color: rgba(255,255,255,0.12); }
+.vd-modo.escolhido { background-color: rgba(255,255,255,0.9); color: #1d1f21; }
+.vd-relatorio { spacing: 6px; padding: 2px 6px 6px 40px; }
+
+.vd-ponto { width: 7px; height: 7px; border-radius: 99px; background-color: #0a74c9; }
+.vd-abas { spacing: 8px; }
+.vd-aba { padding: 9px; border-radius: 11px; border: 2px solid transparent; }
+.vd-aba:hover, .vd-aba:focus { background-color: rgba(255,255,255,0.12); }
+.vd-aba.escolhida { border-color: rgba(255,255,255,0.85); }
+.vd-aviso-cabeca { spacing: 8px; }
+.vd-rolagem { max-height: 380px; }
+
+.vd-tempo-barra { spacing: 4px; }
+.vd-ceu { box-shadow: none; background-color: transparent; background-gradient-direction: vertical;
+  background-gradient-start: rgba(52,86,130,0.92); background-gradient-end: rgba(126,163,200,0.92); }
+.vd-ceu.noite { background-gradient-start: rgba(18,26,48,0.94); background-gradient-end: rgba(58,74,112,0.94); }
+.vd-aba-texto { font-size: 1.2em; font-weight: 500; color: rgba(255,255,255,0.65); padding: 0 4px; }
+.vd-aba-texto:hover, .vd-aba-texto:focus { color: #ffffff; }
+.vd-aba-texto.escolhida { color: #ffffff; font-weight: 800; }
+.vd-temperatura { font-size: 4em; font-weight: 300; }
+.vd-icone-tempo { icon-size: 56px; }
+.vd-icone-tempo.sol { color: #ffc64a; }
+.vd-dia { width: 64px; }
+.vd-rodape { padding-top: 8px; }
+.vd-campo { padding: 9px 12px; border-radius: 10px; background-color: rgba(255,255,255,0.18); color: #ffffff; }
+.vd-conteudo { spacing: 10px; }
+.vd-pilha-coluna .vd-numero { padding-top: 4px; }
+
+/* Painel do relógio */
+.vd-hoje-caixa { padding: 18px 20px; }
+.vd-hoje { width: 600px; }
+.vd-colunas { spacing: 24px; }
+.vd-coluna-esq { width: 236px; spacing: 10px; }
+.vd-coluna-dir { width: 340px; spacing: 8px; }
+.vd-relogios { spacing: 16px; }
+.vd-hora { font-size: 1.5em; font-weight: 800; }
+.vd-semana { font-size: 1.6em; font-weight: 800; padding: 4px 0; }
+.vd-dia-futuro { font-weight: 700; color: #a9cdf0; padding-top: 6px; }
+.vd-tarefa { padding: 5px 0; border-radius: 8px; }
+.vd-rolagem-hoje { max-height: 220px; }
+
+/* Dock ampliado */
+.vd-dock-traco { background-color: rgba(255,255,255,0.25); }
+.vd-dock-ponto { width: 4px; height: 4px; border-radius: 99px; background-color: #ffffff; }
+.vd-dock-aviso { min-width: 14px; height: 16px; padding: 0 3px; border-radius: 99px; background-color: #e5372c; color: #ffffff; font-size: 9px; font-weight: 700; text-align: center; }
+
+/* Prévia das janelas */
+.vd-previa { spacing: 10px; padding: 12px; border-radius: 18px; background-color: rgba(92,97,103,0.92); border: 1px solid rgba(255,255,255,0.22); box-shadow: 0 6px 20px rgba(0,0,0,0.35); color: #ffffff; }
+.vd-previa-janela { spacing: 6px; width: 210px; }
+.vd-previa-titulo { font-size: 0.92em; font-weight: 600; }
+.vd-previa-quadro { border-radius: 8px; padding: 0; }
+.vd-previa-quadro:hover, .vd-previa-quadro:focus { background-color: rgba(255,255,255,0.16); }
+
+/* Controles */
+.vd-dupla { spacing: 20px; }
+.vd-meia { width: 190px; }
+.vd-atalho { width: 182px; padding: 6px 4px; border-radius: 10px; }
+.vd-atalho.ligado { background-color: rgba(255,255,255,0.2); }
+.vd-nome-som { width: 110px; }
+.vd-usos { spacing: 34px; }
+.vd-uso { spacing: 5px; }
+.vd-bolinhas { spacing: 3px; }
+.vd-bolinha { width: 5px; height: 5px; border-radius: 99px; background-color: #ffffff; }
+.vd-pe { spacing: 10px; }
+.vd-redondo { padding: 9px; border-radius: 99px; background-color: rgba(255,255,255,0.14); }
+.vd-redondo:hover, .vd-redondo:focus { background-color: rgba(255,255,255,0.28); }
+/* o Dash to Dock deixa 14 px embaixo dos icones e 10 px em cima; aqui ficam centralizados.
+   Precisa estar numa extensao: as regras do tema perdem para as do Dash to Dock */
+#uiGroup #dashtodockContainer.bottom #dash .dash-item-container .overview-tile { padding-top: 12px; padding-bottom: 12px; }
+.vd-lugar { width: 84px; }
+
+.vd-dica { padding: 5px 10px; border-radius: 9px; background-color: rgba(40,43,47,0.95); border: 1px solid rgba(255,255,255,0.18); color: #ffffff; font-size: 0.88em; }
+.vd-segundo { spacing: 8px; }
+.vd-icone-app { icon-size: 28px; }
+.vd-app { padding: 6px; border-radius: 12px; }
+.vd-app:hover, .vd-app:focus { background-color: rgba(255,255,255,0.16); }
+.vd-app.escolhido { background-color: rgba(255,255,255,0.26); }
+.vd-opcoes { spacing: 2px; padding: 8px 10px; border-radius: 14px; background-color: rgba(255,255,255,0.08); }
+.vd-opcoes .popup-menu-item { padding: 6px 8px; border-radius: 9px; }
+.vd-nivel { padding: 3px 4px; }
+.vd-nome-nivel { border-radius: 8px; }
+.vd-opcao { padding: 7px 8px; border-radius: 9px; }
+.vd-carga { padding: 4px 10px; border-radius: 99px; background-color: rgba(255,255,255,0.14); }
+.vd-carga:hover, .vd-carga:focus { background-color: rgba(255,255,255,0.26); }
+.vd-rotulo-controles { spacing: 7px; padding: 0 10px; margin: 4px 0; border-radius: 99px; background-color: rgba(255,255,255,0.18); font-weight: 700; }
+.vd-botao-controles:hover .vd-rotulo-controles, .vd-botao-controles:active .vd-rotulo-controles { background-color: rgba(255,255,255,0.30); }
+.vd-extras { spacing: 8px; }
+#panel .panel-button.vd-botao-controles, #panel .panel-button.vd-botao-controles:hover, #panel .panel-button.vd-botao-controles:active, #panel .panel-button.vd-botao-controles:checked, #panel .panel-button.vd-botao-controles:focus { background-color: transparent; box-shadow: none; }

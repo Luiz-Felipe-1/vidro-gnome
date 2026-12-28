@@ -1,0 +1,10 @@
+{
+  "uuid": "vidro@lfsaes",
+  "name": "Vidro",
+  "description": "Painéis de controles, Wi-Fi, som, bateria, tempo e notificações em estilo vidro, com ampliação do dock.",
+  "shell-version": [
+    "48"
+  ],
+  "version-name": "1.0",
+  "url": "https://github.com/Luiz-Felipe-1/vidro-gnome"
+}
